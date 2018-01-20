@@ -5,3 +5,8 @@
 
 ## Hardware Components
 * [HP Compaq 515](https://support.hp.com/cl-es/document/c02785143)
+
+## Software Components
+* [Centos 7 Minimal ISO](https://www.centos.org/download)
+* [Linux Kernel 4.9.77](https://www.kernel.org/pub/linux/kernel/v4.x/linux-4.9.77.tar.gz)
+* [Preempt Real Time Patch 4.9.76-rt61](https://www.kernel.org/pub/linux/kernel/projects/rt/4.9/patch-4.9.76-rt61.patch.gz)
