@@ -11,8 +11,14 @@
 * [Preempt Real Time Patch 4.9.76-rt61](https://www.kernel.org/pub/linux/kernel/projects/rt/4.9/patch-4.9.76-rt61.patch.gz)
 
 ## Software Configurations
-1. Enable ethernet interface
+1. Enable ethernet interface to start automatically.
 ```
-vim /etc/sysconfig/network-scripts/ifcfg-eth0 
+vi /etc/sysconfig/network-scripts/ifcfg-eth0 
 ONBOOT=yes
+```
+1. Configure plymouth to display the system load details.
+```
+plymouth-set-default-theme details
+dracut -f
+reboot
 ```
