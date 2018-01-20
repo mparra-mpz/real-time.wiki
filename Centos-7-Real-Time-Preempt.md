@@ -1,6 +1,7 @@
 * Hardware Components
 * Software Components
 * System Configurations
+* Configure and Compile Kernel Real Time
 
 ## Hardware Components
 * [HP Compaq 515](https://support.hp.com/cl-es/document/c02785143)
@@ -44,4 +45,11 @@ yum install net-tools wget htop vim stress lm_sensors git
 yum install make gcc gcc-c++ gcc-gnat gcc-gfortran perl
 yum install patch ncurses ncurses-devel numactl numactl-devel
 yum install openssl openssl-devel bc elfutils-libelf elfutils-libelf-devel
+```
+
+## Configure and Compile Kernel Real Time
+* Get the kernel sources and real time patch.
+```
+wget -c https://www.kernel.org/pub/linux/kernel/v4.x/linux-4.9.77.tar.gz
+wget -c https://www.kernel.org/pub/linux/kernel/projects/rt/4.9/patch-4.9.76-rt61.patch.gz
 ```
