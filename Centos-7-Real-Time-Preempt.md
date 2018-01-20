@@ -23,3 +23,8 @@ dracut -f
 reboot
 ```
 * Install and configure ssh service.
+```
+yum install openssh openssh-server openssh-clients
+chkconfig sshd on
+service sshd start
+```
