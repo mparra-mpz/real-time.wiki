@@ -1,7 +1,6 @@
 * Hardware Components
 * Software Components
-* Hardware Assembly
-* Software Development
+* Software Configurations
 
 ## Hardware Components
 * [HP Compaq 515](https://support.hp.com/cl-es/document/c02785143)
@@ -10,3 +9,10 @@
 * [Centos 7 Minimal ISO](https://www.centos.org/download)
 * [Linux Kernel 4.9.77](https://www.kernel.org/pub/linux/kernel/v4.x/linux-4.9.77.tar.gz)
 * [Preempt Real Time Patch 4.9.76-rt61](https://www.kernel.org/pub/linux/kernel/projects/rt/4.9/patch-4.9.76-rt61.patch.gz)
+
+## Software Configurations
+1. Enable ethernet interface
+``
+vim /etc/sysconfig/network-scripts/ifcfg-eth0 
+ONBOOT=yes
+``
