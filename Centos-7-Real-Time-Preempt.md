@@ -32,3 +32,8 @@ dracut -f
 yum install epel-release
 yum localinstall --nogpgcheck https://download1.rpmfusion.org/free/el/rpmfusion-free-release-7.noarch.rpm https://download1.rpmfusion.org/nonfree/el/rpmfusion-nonfree-release-7.noarch.rpm
 ```
+* Update the System and reboot it.
+```
+yum -y update
+reboot
+```
