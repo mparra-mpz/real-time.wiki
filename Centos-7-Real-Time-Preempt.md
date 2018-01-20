@@ -16,7 +16,7 @@
 vi /etc/sysconfig/network-scripts/ifcfg-eth0 
 ONBOOT=yes
 ```
-* Install and configure ssh service.
+* Install and initialize ssh service.
 ```
 yum install openssh openssh-server openssh-clients
 chkconfig sshd on
