@@ -37,3 +37,11 @@ yum localinstall --nogpgcheck https://download1.rpmfusion.org/free/el/rpmfusion-
 yum -y update
 reboot
 ```
+* Install software necessary for the kernel compilation.
+```
+yum install kernel kernel-devel kernel-headers
+yum install net-tools wget htop vim stress lm-sensors git
+yum install make gcc gcc-c++ gcc-gnat gcc-gfortran perl
+yum install patch ncurses ncurses-devel numactl numactl-devel
+yum install openssl openssl-devel bc elfutils-libelf elfutils-libelf-devel
+```
