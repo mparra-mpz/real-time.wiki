@@ -12,7 +12,7 @@
 
 ## Software Configurations
 1. Enable ethernet interface
-``
+```
 vim /etc/sysconfig/network-scripts/ifcfg-eth0 
 ONBOOT=yes
-``
+```
