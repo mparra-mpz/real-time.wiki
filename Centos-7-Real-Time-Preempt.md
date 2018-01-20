@@ -20,7 +20,6 @@ ONBOOT=yes
 ```
 plymouth-set-default-theme details
 dracut -f
-reboot
 ```
 * Install and configure ssh service.
 ```
