@@ -16,14 +16,14 @@
 vi /etc/sysconfig/network-scripts/ifcfg-eth0 
 ONBOOT=yes
 ```
-* Configure plymouth to display the system load details.
-```
-plymouth-set-default-theme details
-dracut -f
-```
 * Install and configure ssh service.
 ```
 yum install openssh openssh-server openssh-clients
 chkconfig sshd on
 service sshd start
+```
+* Configure plymouth to display the system load details.
+```
+plymouth-set-default-theme details
+dracut -f
 ```
