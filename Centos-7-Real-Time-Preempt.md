@@ -65,3 +65,7 @@ cp -rf /boot/config-3.10.0-693.11.6.el7.x86_64 .config
 ```
 make menuconfig
 ```
+* Compile the kernel sources, to speed up the process use all the cores with the option -j and numbers of cores plus one, in my case 3.
+```
+make -j3
+```
