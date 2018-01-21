@@ -81,9 +81,16 @@ make modules_install
 ```
 make install
 ```
-* In the **/boot** partition you will find the new kernel files:
+* In the **/boot** partition you will find the new kernel files.
 ```
 -rw-r--r--. 1 root root 5,5M ene 20 19:29 vmlinuz-4.9.77
 -rw-r--r--. 1 root root 3,1M ene 20 19:29 System.map-4.9.77
 -rw-------. 1 root root  55M ene 20 19:33 initramfs-4.9.77.img
+```
+* Configure grub to use the new kernel.
+```
+vim /etc/default/grub
+GRUB_DEFAULT=0
+
+grub2-mkconfig -o /boot/grub2/grub.cfg
 ```
