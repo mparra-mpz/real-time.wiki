@@ -94,3 +94,7 @@ GRUB_DEFAULT=0
 
 grub2-mkconfig -o /boot/grub2/grub.cfg
 ```
+* Smile :) we are done, so reboot the system.
+```
+reboot
+```
