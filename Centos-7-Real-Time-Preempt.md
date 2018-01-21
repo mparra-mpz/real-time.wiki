@@ -69,3 +69,8 @@ make menuconfig
 ```
 make -j3
 ```
+* Compile the kernel modules
+, to speed up the process use all the cores with the option -j and numbers of cores plus one, in my case 3.
+```
+make modules -j3
+```
