@@ -73,3 +73,11 @@ make -j3
 ```
 make modules -j3
 ```
+* Install the kernel modules.
+```
+make modules_install
+```
+* Install the kernel.
+```
+make install
+```
