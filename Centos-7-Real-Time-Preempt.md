@@ -48,8 +48,11 @@ yum install openssl openssl-devel bc elfutils-libelf elfutils-libelf-devel
 ```
 
 ## Configure and Compile Kernel Real Time
-* Get the kernel sources and real time patch.
+* Get the kernel sources and real time patch and uncompress them.
 ```
 wget -c https://www.kernel.org/pub/linux/kernel/v4.x/linux-4.9.77.tar.gz
 wget -c https://www.kernel.org/pub/linux/kernel/projects/rt/4.9/patch-4.9.76-rt61.patch.gz
+
+tar xvzf linux-4.9.77.tar.gz 
+gunzip patch-4.9.76-rt61.patch.gz 
 ```
