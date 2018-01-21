@@ -56,3 +56,8 @@ wget -c https://www.kernel.org/pub/linux/kernel/projects/rt/4.9/patch-4.9.76-rt6
 tar xvzf linux-4.9.77.tar.gz 
 gunzip patch-4.9.76-rt61.patch.gz 
 ```
+* Create a kernel configuration file, first copy the current kernel configuration file to kernel sources folder.
+```
+cd linux-4.9.77
+cp -rf /boot/config-3.10.0-693.11.6.el7.x86_64 .config
+```
