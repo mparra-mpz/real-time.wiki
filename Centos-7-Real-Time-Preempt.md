@@ -65,7 +65,7 @@ cp -rf /boot/config-3.10.0-693.11.6.el7.x86_64 .config
 ```
 patch -p1 < ../patch-4.9.76-rt61.patch
 ```
-* Access to kernel configuration menu and disable the Virtualization and Power Management and ACPI options (Disable all the functionalities except **Device power management core functionality**).
+* Access to kernel configuration menu and disable the Virtualization and Power Management and ACPI options (Disable all the functionalities except **Device power management core functionality**). Now you have to enable the preempt capacities, go to **Processor type and features**, then to **Preemption Model** and finally select **Fully Preemptible Kernel**. Save the configuration and exit from configuration menu.
 ```
 make menuconfig
 ```
