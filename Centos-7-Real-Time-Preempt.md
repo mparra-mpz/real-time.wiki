@@ -1,7 +1,7 @@
-* Hardware Components
-* Software Components
-* System Configurations
-* Configure and Compile Kernel Real Time
+* [Hardware Components](https://github.com/mparra-mpz/real-time/wiki/Centos-7-Real-Time-Preempt#hardware-components)
+* [Software Components](https://github.com/mparra-mpz/real-time/wiki/Centos-7-Real-Time-Preempt#software-components)
+* [System Configurations](https://github.com/mparra-mpz/real-time/wiki/Centos-7-Real-Time-Preempt#system-configurations)
+* [Configure and Compile Kernel Real Time](https://github.com/mparra-mpz/real-time/wiki/Centos-7-Real-Time-Preempt#configure-and-compile-kernel-real-time)
 
 ## Hardware Components
 * [HP Compaq 515](https://support.hp.com/cl-es/document/c02785143)
