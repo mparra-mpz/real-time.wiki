@@ -102,3 +102,8 @@ grub2-mkconfig -o /boot/grub2/grub.cfg
 ```
 reboot
 ```
+* After the reboot the new kernel preempt will be loaded.
+```
+uname -a
+Linux tarro 4.9.77-rt61 #2 SMP PREEMPT RT Sun Jan 21 20:48:18 -03 2018 x86_64 x86_64 x86_64 GNU/Linux
+```
